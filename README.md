@@ -4,6 +4,10 @@ I'm a senior software engineer in Dhaka, Bangladesh, with 8+ years of building E
 I build the APIs, databases and admin screens that companies use to buy, stock, pay and report.
 I'm open to Lead, Staff and Architect roles, and to B2B projects.
 
+### Projects
+
+[nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core): an ERP backend for stock, purchasing and a double-entry ledger, built with NestJS, PostgreSQL and Redis.
+
 ### Tech stack
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
