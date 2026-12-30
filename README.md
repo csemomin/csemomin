@@ -8,6 +8,8 @@ I'm open to Lead, Staff and Architect roles, and to B2B projects.
 
 [nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core): an ERP backend for stock, purchasing and a double-entry ledger, built with NestJS, PostgreSQL and Redis.
 
+[erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs): admin screens for nestjs-erp-core, with a dashboard, stock, purchase order approval and the ledger, built with Next.js and React.
+
 ### Tech stack
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
