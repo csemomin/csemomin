@@ -4,20 +4,23 @@ I'm Momin Ali, a senior software engineer in Dhaka, Bangladesh, with 8+ years of
 I work on the database, the transactions and the APIs, and on the admin screens people use every day.
 I'm open to Lead, Staff and Architect roles, and to B2B projects.
 
-### Two projects you can run
+### Where to start
 
-Both start with `docker compose up` and use invented data.
+Both projects start with `docker compose up` and use invented data. There is no hosted demo.
 
-**[nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core)**: the backend for stock, purchasing and a double-entry ledger.
+**Hiring managers:** start with [nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core). The README opens with a short review guide for stock locking, the ledger and signed webhooks.
 
 - 50 parallel orders for 20 units sell exactly 20. [See the test](https://github.com/csemomin/nestjs-erp-core/blob/main/test/stock-concurrency.e2e-spec.ts)
 - Every change in stock value posts a balanced journal entry in the same transaction.
 - The reasons, the alternatives and the costs are in the [architecture notes](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/README.md).
 
-**[erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs)**: the admin screens for that backend.
+**Full-stack reviewers:** start with [erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs). The recorded walkthrough of sign-in, approval, goods receiving, stock and the ledger is at the top of that README.
 
 - A large purchase order needs two different people to approve it, in order.
+- A warehouse clerk books a partial delivery, then the rest, against the same order.
 - Browser tests run against the real API, PostgreSQL and Redis on every push.
+
+**Clients who want an ERP demo:** watch the same walkthrough. Then run either project locally if you want to click through it yourself.
 
 ### What I can help with
 
