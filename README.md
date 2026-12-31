@@ -25,6 +25,17 @@ Both start with `docker compose up` and use invented data.
 - Finance and payroll modules where the numbers have to add up
 - Admin screens on top of an existing API
 
+### Skills, and where to see them
+
+| Skill | Where |
+| --- | --- |
+| Docker | [Dockerfile](https://github.com/csemomin/nestjs-erp-core/blob/main/Dockerfile), [docker-compose.yml](https://github.com/csemomin/nestjs-erp-core/blob/main/docker-compose.yml) |
+| CI with GitHub Actions | [ci.yml](https://github.com/csemomin/nestjs-erp-core/blob/main/.github/workflows/ci.yml): lint, types, tests and a real start of the whole stack |
+| PostgreSQL | [Row locking](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/0001-stock-locking.md), [row level security](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/0003-multi-tenancy.md) |
+| Queues and webhooks | [Design](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/0006-webhook-delivery.md), [failure tests](https://github.com/csemomin/nestjs-erp-core/blob/main/test/webhooks.e2e-spec.ts) |
+| Testing | [API tests](https://github.com/csemomin/nestjs-erp-core/tree/main/test), [browser tests](https://github.com/csemomin/erp-web-nextjs/tree/main/e2e) |
+| React and Next.js | [erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs) |
+
 ### Tech stack
 
 **In these projects:** TypeScript, NestJS, Next.js, React, PostgreSQL, Redis, Docker
