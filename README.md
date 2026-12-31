@@ -6,7 +6,7 @@ I'm open to Lead, Staff and Architect roles, and to B2B projects.
 
 ### Where to start
 
-Both projects start with `docker compose up` and use invented data. There is no hosted demo.
+These projects start with `docker compose up` and use invented data. There is no hosted demo.
 
 **Hiring managers:** start with [nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core). The README opens with a short review guide for stock locking, the ledger and signed webhooks.
 
@@ -21,6 +21,10 @@ Both projects start with `docker compose up` and use invented data. There is no 
 - Browser tests run against the real API, PostgreSQL and Redis on every push.
 
 **Clients who want an ERP demo:** watch the same walkthrough. Then run either project locally if you want to click through it yourself.
+
+**Python reviewers:** [python-fastapi-erp-reporting](https://github.com/csemomin/python-fastapi-erp-reporting). CSV import, rejected rows, stock and reconciliation reports. Python is a secondary language for me.
+
+**Go reviewers:** [go-erp-event-worker](https://github.com/csemomin/go-erp-event-worker). Signed ERP webhooks, stored once, retried, and replayed when they fail. Go is a secondary language for me.
 
 ### What I can help with
 
@@ -38,10 +42,14 @@ Both projects start with `docker compose up` and use invented data. There is no 
 | Queues and webhooks | [Design](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/0006-webhook-delivery.md), [failure tests](https://github.com/csemomin/nestjs-erp-core/blob/main/test/webhooks.e2e-spec.ts) |
 | Testing | [API tests](https://github.com/csemomin/nestjs-erp-core/tree/main/test), [browser tests](https://github.com/csemomin/erp-web-nextjs/tree/main/e2e) |
 | React and Next.js | [erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs) |
+| Python, secondary | [python-fastapi-erp-reporting](https://github.com/csemomin/python-fastapi-erp-reporting) |
+| Go, secondary | [go-erp-event-worker](https://github.com/csemomin/go-erp-event-worker) |
 
 ### Tech stack
 
 **In these projects:** TypeScript, NestJS, Next.js, React, PostgreSQL, Redis, Docker
+
+**Secondary languages, with a public repo:** Python, FastAPI, Go
 
 **Also:** Node.js, Express, Laravel, PHP, MySQL, MongoDB, AWS, Terraform
 
