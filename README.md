@@ -1,72 +1,37 @@
-# I build ERP systems that keep stock and accounts correct
+# Momin Ali
 
-I'm Momin Ali, a senior software engineer in Dhaka, Bangladesh, with 8+ years of building ERP, finance, procurement, inventory and HR/payroll systems.
-I work on the database, the transactions and the APIs, and on the admin screens people use every day.
-I'm open to Lead, Staff and Architect roles, and to B2B projects.
+**Senior software engineer, Dhaka. Open to Lead, Staff and Architect roles, remote or in Bangladesh, and to contract ERP work.**
 
-### Where to start
+I have spent 8+ years building ERP systems: purchasing, inventory, finance, payroll and fixed assets, including modules for banks and universities. I have led teams of 5 to 10 engineers. I write mostly TypeScript with NestJS and Next.js, and Laravel on the PHP side.
 
-My client and employer work is private. These are public personal projects in the same business areas, with invented data. They run locally with Docker, except the Terraform one, which is validated and not deployed. There is no hosted demo.
+My employer and client code is private, so I built a public ERP in the same business areas, with invented companies and data. There is no hosted demo. Most parts start with `docker compose up`. The AI assistant needs the ERP API running first. The migration tool starts its databases, then runs a dry run. The Terraform sketch is validated and not deployed.
 
-**Hiring managers:** start with [nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core). The README opens with a short review guide for stock locking, the ledger and signed webhooks.
+[![Dashboard of the admin screens: orders waiting for approval, expected deliveries, low stock, and stock value that agrees with the ledger](https://raw.githubusercontent.com/csemomin/erp-web-nextjs/main/docs/screenshots/dashboard.png)](https://github.com/csemomin/erp-web-nextjs)
 
-- 50 parallel orders for 20 units sell exactly 20. [See the test](https://github.com/csemomin/nestjs-erp-core/blob/main/test/stock-concurrency.e2e-spec.ts)
-- Every change in stock value posts a balanced journal entry in the same transaction.
-- The reasons, the alternatives and the costs are in the [architecture notes](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/README.md).
+## Start here
 
-**Full-stack reviewers:** start with [erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs). The recorded walkthrough of sign-in, approval, goods receiving, stock and the ledger is at the top of that README.
+**10 minutes.** Open [nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core). Its README has a review guide that links the code, the decision record and the test for three hard parts: stock locking, ledger posting and signed webhooks.
 
-- A large purchase order needs two different people to approve it, in order.
-- A warehouse clerk books a partial delivery, then the rest, against the same order.
-- Browser tests run against the real API, PostgreSQL and Redis on every push.
+**1 minute, no code.** Watch the [67 second walkthrough](https://github.com/csemomin/erp-web-nextjs/blob/main/docs/walkthrough.mp4) of sign-in, order approval, goods receiving, stock and the ledger.
 
-**Clients who want an ERP demo:** watch the same walkthrough. Then run either project locally if you want to click through it yourself. If you are moving from spreadsheets or an old database, see [erp-data-migration](https://github.com/csemomin/erp-data-migration): a dry run lists the bad rows before anything is written.
+## What the projects prove
 
-**Payroll and Laravel:** [laravel-payroll-engine](https://github.com/csemomin/laravel-payroll-engine). Calculate a month, approve it, and post a balanced journal once. The pay rules are examples, not tax law.
+| Business problem | What I built | Proof |
+| --- | --- | --- |
+| Many people sell, receive and move the same stock at once | Row locks, idempotent requests, approvals and a double-entry ledger in [nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core) | [50 parallel orders for 20 units sell exactly 20](https://github.com/csemomin/nestjs-erp-core/blob/main/test/stock-concurrency.e2e-spec.ts) |
+| Staff need approvals and deliveries without security holes | Next.js screens where a script cannot read the login tokens, and injected scripts do not run, in [erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs) | [Playwright tests against the real API on every push](https://github.com/csemomin/erp-web-nextjs/tree/main/e2e) |
+| Payroll must add up and post to the books once | Calculate, approve, post, with money in whole minor units in [laravel-payroll-engine](https://github.com/csemomin/laravel-payroll-engine) | [A run cannot be posted twice, and a request that loses the race for a month gets a clear error](https://github.com/csemomin/laravel-payroll-engine/blob/main/tests/Feature/PayrollRunTest.php) |
+| AI on company data must not leak or write on its own | Tool calls checked against the user's permissions, writes only after confirmation, in [nestjs-erp-ai-assistant](https://github.com/csemomin/nestjs-erp-ai-assistant) | [A user without ledger permission is refused, and the ERP is not called](https://github.com/csemomin/nestjs-erp-ai-assistant/blob/main/src/assistant.service.spec.ts) |
+| Bad spreadsheet data ruins a new system | Dry run, reject report and reconciled import in [erp-data-migration](https://github.com/csemomin/erp-data-migration) | [Handover notes](https://github.com/csemomin/erp-data-migration/blob/main/docs/HANDOVER.md) and [validation tests](https://github.com/csemomin/erp-data-migration/blob/main/test/validate.test.js) |
 
-**AI on ERP data:** [nestjs-erp-ai-assistant](https://github.com/csemomin/nestjs-erp-ai-assistant). It checks the user's permissions before each lookup, and creates a requisition only after a person confirms it.
+## Skills
 
-**Infrastructure:** [erp-aws-terraform](https://github.com/csemomin/erp-aws-terraform). A sketch of the ERP backend on AWS, checked in CI and never applied.
+**Main:** Node.js, TypeScript, NestJS, Express, Next.js, React, Laravel, PHP, PostgreSQL, MySQL, Redis, MongoDB, Docker, GitHub Actions, AWS
 
-**Secondary languages:**
+**Also:** Terraform ([AWS sketch, validated and not deployed](https://github.com/csemomin/erp-aws-terraform)), SQL Server, Oracle, Kubernetes, GraphQL
 
-- Python: [python-fastapi-erp-reporting](https://github.com/csemomin/python-fastapi-erp-reporting). CSV import, rejected rows, stock and reconciliation reports.
-- Go: [go-erp-event-worker](https://github.com/csemomin/go-erp-event-worker). Signed ERP webhooks, stored once, retried, and replayed when they fail.
-- Java: [spring-erp-fixed-assets](https://github.com/csemomin/spring-erp-fixed-assets). Monthly straight-line depreciation that posts once and balances.
+**Secondary:** Python with FastAPI ([ERP reporting](https://github.com/csemomin/python-fastapi-erp-reporting)), Go ([webhook worker](https://github.com/csemomin/go-erp-event-worker)), Java with Spring Boot ([fixed assets](https://github.com/csemomin/spring-erp-fixed-assets))
 
-### What I can help with
+## Contact
 
-- Stock, purchasing and approval flows used by many people at once
-- Finance, payroll and fixed asset modules where the numbers have to add up
-- Moving products, suppliers and opening stock out of spreadsheets or an old database
-- Admin screens on top of an existing API
-
-### Skills, and where to see them
-
-| Skill | Where |
-| --- | --- |
-| Docker | [Dockerfile](https://github.com/csemomin/nestjs-erp-core/blob/main/Dockerfile), [docker-compose.yml](https://github.com/csemomin/nestjs-erp-core/blob/main/docker-compose.yml) |
-| CI with GitHub Actions | [ci.yml](https://github.com/csemomin/nestjs-erp-core/blob/main/.github/workflows/ci.yml): lint, types, tests and a real start of the whole stack |
-| PostgreSQL | [Row locking](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/0001-stock-locking.md), [row level security](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/0003-multi-tenancy.md) |
-| Queues and webhooks | [Design](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/0006-webhook-delivery.md), [failure tests](https://github.com/csemomin/nestjs-erp-core/blob/main/test/webhooks.e2e-spec.ts) |
-| Testing | [API tests](https://github.com/csemomin/nestjs-erp-core/tree/main/test), [browser tests](https://github.com/csemomin/erp-web-nextjs/tree/main/e2e) |
-| React and Next.js | [erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs) |
-| Laravel and PHP | [Payroll calculator](https://github.com/csemomin/laravel-payroll-engine/blob/main/app/Payroll/Calculator.php), [post-once test](https://github.com/csemomin/laravel-payroll-engine/blob/main/tests/Feature/PayrollRunTest.php) |
-| AI tools with permissions | [Assistant service](https://github.com/csemomin/nestjs-erp-ai-assistant/blob/main/src/assistant.service.ts), [evaluation test](https://github.com/csemomin/nestjs-erp-ai-assistant/blob/main/src/eval.spec.ts) |
-| MySQL and data migration | [Validation rules](https://github.com/csemomin/erp-data-migration/blob/main/src/validate.js), [handover notes](https://github.com/csemomin/erp-data-migration/blob/main/docs/HANDOVER.md) |
-| Terraform, validated only | [erp-aws-terraform](https://github.com/csemomin/erp-aws-terraform) |
-| Python, secondary | [python-fastapi-erp-reporting](https://github.com/csemomin/python-fastapi-erp-reporting) |
-| Go, secondary | [go-erp-event-worker](https://github.com/csemomin/go-erp-event-worker) |
-| Java, secondary | [Depreciation rule](https://github.com/csemomin/spring-erp-fixed-assets/blob/main/src/main/java/com/csemomin/fixedassets/domain/StraightLineDepreciation.java) |
-
-### Tech stack
-
-**In these projects:** Node.js, TypeScript, NestJS, Next.js, React, Laravel, PHP, PostgreSQL, MySQL, Redis, Docker, Terraform
-
-**Secondary languages, with a public repo:** Python, FastAPI, Go, Java, Spring Boot
-
-**Also:** Express, MongoDB, AWS
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/mominali)
+Experience and full work history: [LinkedIn](https://www.linkedin.com/in/mominali)
