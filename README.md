@@ -6,13 +6,11 @@ I have spent 8+ years building ERP systems: purchasing, inventory, finance, payr
 
 My employer and client code is private, so I built a public ERP in the same business areas, with invented companies and data. There is no hosted demo. Most parts start with `docker compose up`. The AI assistant needs the ERP API running first. The migration tool starts its databases, then runs a dry run. The Terraform sketch is validated and not deployed.
 
-[![Dashboard of the admin screens: orders waiting for approval, expected deliveries, low stock, and stock value that agrees with the ledger](https://raw.githubusercontent.com/csemomin/erp-web-nextjs/main/docs/screenshots/dashboard.png)](https://github.com/csemomin/erp-web-nextjs)
-
 ## Start here
 
 **10 minutes.** Open [nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core). Its README has a review guide that links the code, the decision record and the test for three hard parts: stock locking, ledger posting and signed webhooks.
 
-**1 minute, no code.** Watch the [67 second walkthrough](https://github.com/csemomin/erp-web-nextjs/blob/main/docs/walkthrough.mp4) of sign-in, order approval, goods receiving, stock and the ledger.
+**1 minute, no code.** Watch the [67 second walkthrough](https://github.com/csemomin/erp-web-nextjs/blob/main/docs/walkthrough.mp4) of sign-in, order approval, goods receiving, stock and the ledger. The screenshots are in the [erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs) README.
 
 ## What the projects prove
 
