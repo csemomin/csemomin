@@ -6,7 +6,7 @@ I'm open to Lead, Staff and Architect roles, and to B2B projects.
 
 ### Where to start
 
-These projects start with `docker compose up` and use invented data. There is no hosted demo.
+My client and employer work is private. These are public personal projects in the same business areas, with invented data. They run locally with Docker, except the Terraform one, which is validated and not deployed. There is no hosted demo.
 
 **Hiring managers:** start with [nestjs-erp-core](https://github.com/csemomin/nestjs-erp-core). The README opens with a short review guide for stock locking, the ledger and signed webhooks.
 
@@ -20,16 +20,25 @@ These projects start with `docker compose up` and use invented data. There is no
 - A warehouse clerk books a partial delivery, then the rest, against the same order.
 - Browser tests run against the real API, PostgreSQL and Redis on every push.
 
-**Clients who want an ERP demo:** watch the same walkthrough. Then run either project locally if you want to click through it yourself.
+**Clients who want an ERP demo:** watch the same walkthrough. Then run either project locally if you want to click through it yourself. If you are moving from spreadsheets or an old database, see [erp-data-migration](https://github.com/csemomin/erp-data-migration): a dry run lists the bad rows before anything is written.
 
-**Python reviewers:** [python-fastapi-erp-reporting](https://github.com/csemomin/python-fastapi-erp-reporting). CSV import, rejected rows, stock and reconciliation reports. Python is a secondary language for me.
+**Payroll and Laravel:** [laravel-payroll-engine](https://github.com/csemomin/laravel-payroll-engine). Calculate a month, approve it, and post a balanced journal once. The pay rules are examples, not tax law.
 
-**Go reviewers:** [go-erp-event-worker](https://github.com/csemomin/go-erp-event-worker). Signed ERP webhooks, stored once, retried, and replayed when they fail. Go is a secondary language for me.
+**AI on ERP data:** [nestjs-erp-ai-assistant](https://github.com/csemomin/nestjs-erp-ai-assistant). It checks the user's permissions before each lookup, and drafts a requisition that a person has to confirm.
+
+**Infrastructure:** [erp-aws-terraform](https://github.com/csemomin/erp-aws-terraform). A sketch of the ERP backend on AWS, checked in CI and never applied.
+
+**Secondary languages:**
+
+- Python: [python-fastapi-erp-reporting](https://github.com/csemomin/python-fastapi-erp-reporting). CSV import, rejected rows, stock and reconciliation reports.
+- Go: [go-erp-event-worker](https://github.com/csemomin/go-erp-event-worker). Signed ERP webhooks, stored once, retried, and replayed when they fail.
+- Java: [spring-erp-fixed-assets](https://github.com/csemomin/spring-erp-fixed-assets). Monthly straight-line depreciation that posts once and balances.
 
 ### What I can help with
 
 - Stock, purchasing and approval flows used by many people at once
-- Finance and payroll modules where the numbers have to add up
+- Finance, payroll and fixed asset modules where the numbers have to add up
+- Moving products, suppliers and opening stock out of spreadsheets or an old database
 - Admin screens on top of an existing API
 
 ### Skills, and where to see them
@@ -42,16 +51,21 @@ These projects start with `docker compose up` and use invented data. There is no
 | Queues and webhooks | [Design](https://github.com/csemomin/nestjs-erp-core/blob/main/docs/adr/0006-webhook-delivery.md), [failure tests](https://github.com/csemomin/nestjs-erp-core/blob/main/test/webhooks.e2e-spec.ts) |
 | Testing | [API tests](https://github.com/csemomin/nestjs-erp-core/tree/main/test), [browser tests](https://github.com/csemomin/erp-web-nextjs/tree/main/e2e) |
 | React and Next.js | [erp-web-nextjs](https://github.com/csemomin/erp-web-nextjs) |
+| Laravel and PHP | [Payroll calculator](https://github.com/csemomin/laravel-payroll-engine/blob/main/app/Payroll/Calculator.php), [post-once test](https://github.com/csemomin/laravel-payroll-engine/blob/main/tests/Feature/PayrollRunTest.php) |
+| AI tools with permissions | [Assistant service](https://github.com/csemomin/nestjs-erp-ai-assistant/blob/main/src/assistant.service.ts), [evaluation test](https://github.com/csemomin/nestjs-erp-ai-assistant/blob/main/src/eval.spec.ts) |
+| MySQL and data migration | [Validation rules](https://github.com/csemomin/erp-data-migration/blob/main/src/validate.js), [handover notes](https://github.com/csemomin/erp-data-migration/blob/main/docs/HANDOVER.md) |
+| Terraform, validated only | [erp-aws-terraform](https://github.com/csemomin/erp-aws-terraform) |
 | Python, secondary | [python-fastapi-erp-reporting](https://github.com/csemomin/python-fastapi-erp-reporting) |
 | Go, secondary | [go-erp-event-worker](https://github.com/csemomin/go-erp-event-worker) |
+| Java, secondary | [Depreciation rule](https://github.com/csemomin/spring-erp-fixed-assets/blob/main/src/main/java/com/csemomin/fixedassets/domain/StraightLineDepreciation.java) |
 
 ### Tech stack
 
-**In these projects:** TypeScript, NestJS, Next.js, React, PostgreSQL, Redis, Docker
+**In these projects:** Node.js, TypeScript, NestJS, Next.js, React, Laravel, PHP, PostgreSQL, MySQL, Redis, Docker, Terraform
 
-**Secondary languages, with a public repo:** Python, FastAPI, Go
+**Secondary languages, with a public repo:** Python, FastAPI, Go, Java, Spring Boot
 
-**Also:** Node.js, Express, Laravel, PHP, MySQL, MongoDB, AWS, Terraform
+**Also:** Express, MongoDB, AWS
 
 ### Contact
 
