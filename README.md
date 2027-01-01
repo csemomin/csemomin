@@ -24,7 +24,7 @@ My client and employer work is private. These are public personal projects in th
 
 **Payroll and Laravel:** [laravel-payroll-engine](https://github.com/csemomin/laravel-payroll-engine). Calculate a month, approve it, and post a balanced journal once. The pay rules are examples, not tax law.
 
-**AI on ERP data:** [nestjs-erp-ai-assistant](https://github.com/csemomin/nestjs-erp-ai-assistant). It checks the user's permissions before each lookup, and drafts a requisition that a person has to confirm.
+**AI on ERP data:** [nestjs-erp-ai-assistant](https://github.com/csemomin/nestjs-erp-ai-assistant). It checks the user's permissions before each lookup, and creates a requisition only after a person confirms it.
 
 **Infrastructure:** [erp-aws-terraform](https://github.com/csemomin/erp-aws-terraform). A sketch of the ERP backend on AWS, checked in CI and never applied.
 
